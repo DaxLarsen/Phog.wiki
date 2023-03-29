@@ -4,4 +4,4 @@ Phog
 
 Look how happy they are
 
-...you could almost say they look g--
+...you could almost say they look g@y
