@@ -12,3 +12,12 @@ Or even Kaareyene! (She's a special case...)
 
 ![k](https://user-images.githubusercontent.com/129093300/231221120-c5f6e708-2653-4f77-8f61-fe937d834041.png)
 
+There's The Shop Keep™
+
+![shopper](https://user-images.githubusercontent.com/129093300/235488103-17deb5f1-c7ee-46c2-aee4-ed8dc0bcf0fc.png)
+
+And Timm!
+
+...
+
+...Timm?
