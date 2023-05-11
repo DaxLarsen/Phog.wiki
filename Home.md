@@ -12,4 +12,4 @@ And here's Kaareyene! The main protagonist. Don't worry, she typically doesn't e
 
 ![k](https://user-images.githubusercontent.com/129093300/231221120-c5f6e708-2653-4f77-8f61-fe937d834041.png)
 
-(list continues is "Meet the side characters!")
+(list continues in "Meet the side characters!")
