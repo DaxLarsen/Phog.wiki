@@ -26,7 +26,7 @@ Jon's favorite word is 'bruh'. Do I need to explain?
 
 There's The Shop Keep™, he totally won't sell you poison. Nope.
 
-![shopper](https://user-images.githubusercontent.com/129093300/235488103-17deb5f1-c7ee-46c2-aee4-ed8dc0bcf0fc.png)
+![Shop_guy](https://github.com/DaxLarsen/Phog/assets/129093300/e67a021f-218d-4ab5-a0f0-a6fb21b070fc)
 
 And Timm!
 
