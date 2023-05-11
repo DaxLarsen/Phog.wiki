@@ -23,3 +23,13 @@ And finally, Jon!
 ![Jon](https://github.com/DaxLarsen/Phog/assets/129093300/54c6a5dc-271e-4637-98f1-ca17927a9168)
 
 Jon's favorite word is 'bruh'. Do I need to explain?
+
+There's The Shop Keep™
+
+![shopper](https://user-images.githubusercontent.com/129093300/235488103-17deb5f1-c7ee-46c2-aee4-ed8dc0bcf0fc.png)
+
+And Timm!
+
+...
+
+...Timm?
