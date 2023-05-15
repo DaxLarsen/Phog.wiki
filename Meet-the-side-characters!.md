@@ -4,7 +4,6 @@ First, we have Bella.
 
 ![ezgif com-gif-maker](https://github.com/DaxLarsen/Phog/assets/129093300/01136361-81f0-4b56-9db7-c1b21b123d1a)
 
-
 Bella is a sleepy little phog. Just let her sleep c:
 
 Then Screm. 
@@ -15,13 +14,13 @@ Sometimes we all need to scream, don't we? Here is the best boy, helping us reme
 
 Kem is next! 
 
-![Kem](https://github.com/DaxLarsen/Phog/assets/129093300/ae64a56c-7d99-4531-aa6b-1e296934ed43)
+![ezgif com-gif-maker (3)](https://github.com/DaxLarsen/Phog/assets/129093300/9d506c4a-19dc-4cf1-a933-a6d8929adfdb)
 
 Kem, also know as Kemit, has seen the end of the muffets. Protect him with your life.
 
 And finally, Jon! 
 
-![Jon](https://github.com/DaxLarsen/Phog/assets/129093300/54c6a5dc-271e-4637-98f1-ca17927a9168)
+![ezgif com-gif-maker (4)](https://github.com/DaxLarsen/Phog/assets/129093300/677f161b-7608-4bf0-82fa-f3a5318a1d59)
 
 Jon's favorite word is 'bruh'. Do I need to explain?
 
