@@ -9,7 +9,7 @@ Bella is a sleepy little phog. Just let her sleep c:
 
 Then Screm. 
 
-![Screm](https://github.com/DaxLarsen/Phog/assets/129093300/c9d9da02-923d-4610-b01d-106f170b770d)
+![ezgif com-gif-maker (2)](https://github.com/DaxLarsen/Phog/assets/129093300/d5d74584-040e-465e-bc6d-e925b671440c)
 
 Sometimes we all need to scream, don't we? Here is the best boy, helping us remember that it's okay.
 
