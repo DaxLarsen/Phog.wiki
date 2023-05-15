@@ -2,7 +2,8 @@ Most people don't care about NPCs. But we here at Phog love to come up with stor
 
 First, we have Bella. 
 
-![Bella](https://github.com/DaxLarsen/Phog/assets/129093300/e5449d7e-5e8e-4628-9434-f769e6000a4b)
+![ezgif com-gif-maker](https://github.com/DaxLarsen/Phog/assets/129093300/01136361-81f0-4b56-9db7-c1b21b123d1a)
+
 
 Bella is a sleepy little phog. Just let her sleep c:
 
