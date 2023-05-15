@@ -33,3 +33,8 @@ And Timm!
 ...
 
 ...Timm?
+
+
+![ezgif com-gif-maker (6)](https://github.com/DaxLarsen/Phog/assets/129093300/2c847ec7-9e94-4ddd-a48b-69e2fa73147d)
+
+Huh, he typically shows up. I wonder where he went...
