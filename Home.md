@@ -6,7 +6,7 @@ We have all sorts of characters for you to look at! For example, Charles! He is 
 
 Elliot is Charles' love interest. Aren't they super cute together? Oh, and don't be deceived by his large bow. It was a gift from Charles. 
 
-![c](https://user-images.githubusercontent.com/129093300/231220993-d7fdc8c3-d825-4117-8e81-c35ebf802165.png)
+![ezgif com-gif-maker (9)](https://github.com/DaxLarsen/Phog/assets/129093300/b92d4c1a-32a5-4987-b614-aea8c391f5c1)
 
 And here's Kaareyene! The main protagonist. Don't worry, she typically doesn't eat small phogs. Mostly.
 
