@@ -10,6 +10,6 @@ Elliot is Charles' love interest. Aren't they super cute together? Oh, and don't
 
 And here's Kaareyene! The main protagonist. Don't worry, she typically doesn't eat small phogs. Mostly.
 
-![k](https://user-images.githubusercontent.com/129093300/231221120-c5f6e708-2653-4f77-8f61-fe937d834041.png)
+![ezgif com-gif-maker (11)](https://github.com/DaxLarsen/Phog/assets/129093300/fc6af3ac-d774-4450-adee-ee9d57c75d0f)
 
 (list continues in "Meet the side characters!")
