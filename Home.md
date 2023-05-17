@@ -2,7 +2,7 @@ Welcome to the Phog wiki!
 
 We have all sorts of characters for you to look at! For example, Charles! He is the main character, and I know you'll just love this derpy little guy! 
 
-![ezgif com-gif-maker (7)](https://github.com/DaxLarsen/Phog/assets/129093300/0211e5fa-f143-4c1f-aecb-37ab70e94715)
+![ezgif com-gif-maker (10)](https://github.com/DaxLarsen/Phog/assets/129093300/2170c886-8155-47f3-9add-a48ebc7f9b7e)
 
 Elliot is Charles' love interest. Aren't they super cute together? Oh, and don't be deceived by his large bow. It was a gift from Charles. 
 
