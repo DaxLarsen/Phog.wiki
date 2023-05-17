@@ -1,6 +1,6 @@
 Phog
 
-![gayyy](https://user-images.githubusercontent.com/129093300/228580905-a200c86f-17ca-4044-b03d-2f051b44d0ec.png)
+![ezgif com-gif-maker (12)](https://github.com/DaxLarsen/Phog/assets/129093300/ba89df7a-89e0-44f7-8c82-7c68917b815c)
 
 Look how happy they are
 
