@@ -20,7 +20,7 @@ Kem, also know as Kemit, has seen the end of the muffets. Protect him with your 
 
 Dumpy is the newest member of the team!
 
-![ezgif com-gif-maker (21)](https://github.com/DaxLarsen/Phog/assets/129093300/e20b8f42-c825-4eb5-aa70-b05d781a63d2)
+![ezgif com-gif-maker (22)](https://github.com/DaxLarsen/Phog/assets/129093300/4632f1ae-c650-46e3-bc8b-fdbe844057a4)
 
 He's a short King, don't make fun of him.
 
