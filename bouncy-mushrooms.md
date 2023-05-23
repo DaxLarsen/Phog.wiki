@@ -1,5 +1,5 @@
-![ezgif com-gif-maker (16)](https://github.com/DaxLarsen/Phog/assets/129093300/54becf10-a25e-4301-819a-bc00ff009fc0)
+![ezgif com-gif-maker (19)](https://github.com/DaxLarsen/Phog/assets/129093300/a157e631-cf98-436e-ad0c-339407b99f8c)
 
 It's a k!ll or be k!lled world out there...
 
-![ezgif com-gif-maker (17)](https://github.com/DaxLarsen/Phog/assets/129093300/7f44f414-ab3a-49e8-87b4-59f3046440ce)
+![ezgif com-gif-maker (18)](https://github.com/DaxLarsen/Phog/assets/129093300/dfa1636c-c11b-47dc-ba50-a2ec9678e88f)
