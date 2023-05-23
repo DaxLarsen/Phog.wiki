@@ -18,6 +18,12 @@ Kem is next!
 
 Kem, also know as Kemit, has seen the end of the muffets. Protect him with your life.
 
+Dumpy is the newest member of the team!
+
+![ezgif com-gif-maker (21)](https://github.com/DaxLarsen/Phog/assets/129093300/e20b8f42-c825-4eb5-aa70-b05d781a63d2)
+
+He's a short King, don't make fun of him.
+
 And finally, Jon! 
 
 ![ezgif com-gif-maker (4)](https://github.com/DaxLarsen/Phog/assets/129093300/677f161b-7608-4bf0-82fa-f3a5318a1d59)
