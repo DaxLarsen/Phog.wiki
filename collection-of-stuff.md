@@ -6,3 +6,6 @@ potions
 
 potions part 2
 ![morepotion](https://github.com/DaxLarsen/Phog/assets/129093300/f40c15dc-2a04-4c6b-abdf-c93f716832d2)
+
+tree
+![thatsonebigtree](https://github.com/DaxLarsen/Phog/assets/129093300/644c7f5c-3480-4849-89fa-6698f03ab0c5)
